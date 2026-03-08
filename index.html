@@ -1,0 +1,405 @@
+<!-- PARA CONVERT ISTO EM PDF, USAR https://www.sejda.com/html-to-pdf . PRIMEIRO É PRECISO FAZER UPLOAD PARA UMA CDN -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CV Ricardo Alves</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Assistant:wght@200..800&family=Inter:wght@100..900&display=swap");
+
+      :root {
+        --main-color: #1c6b6d;
+      }
+
+      * {
+        font-family: "Assistant", sans-serif;
+        font-size: 15px;
+      }
+
+      body,
+      h5,
+      h6,
+      ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .curriculum-vitae {
+        display: flex;
+      }
+
+      .curriculum-vitae__main {
+        width: 80%;
+        padding: 0 32px 24px 32px;
+      }
+
+      .curriculum-vitae__header {
+        background-color: var(--main-color);
+        padding: 48px 0 4px 8px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 42px;
+      }
+
+      .curriculum-vitae__sections {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 12px;
+        color: #535353;
+      }
+
+      .curriculum-vitae__section {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .curriculum-vitae__main-title {
+        background-color: #e1dede;
+        padding: 2px 8px;
+        text-transform: uppercase;
+        font-size: 22px;
+        color: var(--main-color);
+      }
+
+      .curriculum-vitae__info {
+        padding-left: 8px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .curriculum-vitae__info-block {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+
+        > ul {
+          list-style: disc;
+          padding-left: 14px;
+          display: flex;
+          flex-direction: column;
+          gap: 2px;
+        }
+      }
+
+      .curriculum-vitae__divider {
+        background-color: #e1dede;
+        height: 1px;
+      }
+
+      .curriculum-vitae__languages {
+        display: flex;
+        gap: 12px;
+
+        > :first-child {
+          padding-right: 16px;
+          border-right: 1px solid #e1dede;
+        }
+      }
+
+      .curriculum-vitae__personal {
+        width: 20%;
+        background-color: var(--main-color);
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .curriculum-vitae__personal-section {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+      }
+
+      .curriculum-vitae__personal-title {
+        text-transform: uppercase;
+        background-color: white;
+        padding-block: 8px;
+        padding-inline: 18px;
+        color: var(--main-color);
+        font-size: 18px;
+      }
+
+      .curriculum-vitae__contact {
+        padding-left: 18px;
+        color: white;
+
+        > li {
+          display: flex;
+          gap: 4px;
+          margin-block: 4px;
+        }
+      }
+
+      .curriculum-vitae__icon {
+        width: 16px;
+        height: 16px;
+        margin-top: 4px;
+      }
+
+      .curriculum-vitae__skills {
+        list-style: disc;
+        padding-left: 34px;
+        color: white;
+        text-transform: uppercase;
+
+        > li {
+          margin-block: 4px;
+        }
+      }
+
+      .curriculum-vitae__foto {
+        width: 150px;
+        height: 150px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="curriculum-vitae">
+      <div class="curriculum-vitae__main">
+        <div class="curriculum-vitae__header">
+          Hello, I'm Ricardo Ribeiro Alves
+        </div>
+        <div class="curriculum-vitae__sections">
+          <div class="curriculum-vitae__section">
+            <h5 class="curriculum-vitae__main-title">Professional summary</h5>
+            <div class="curriculum-vitae__info">
+              <div>
+                Fast-learning web developer and technical leader with
+                <b>6 years of experience</b>, currently leading a team of
+                front-end developers. Focused on constantly improving technical
+                and soft skills, with significant resilience and adaptability
+                when facing problems.
+              </div>
+              <div>
+                Developed multiple web applications using <b>React</b>,
+                <b>Redux</b>, <b>React-Query</b>, <b>TypeScript</b>,
+                <b>Module Federation</b> and the
+                <b>Micro-frontends</b>
+                architecture.
+              </div>
+            </div>
+          </div>
+          <div class="curriculum-vitae__section">
+            <h5 class="curriculum-vitae__main-title">Experience</h5>
+            <div class="curriculum-vitae__info">
+              <div class="curriculum-vitae__info-block">
+                <div>
+                  <b>AVANCEESoftware</b>, Leiria, Portugal, Jun 2021 - Present
+                </div>
+                <b>Tech Lead - Front-End</b>
+                <ul>
+                  <li>
+                    Implemented a <b>micro-frontends</b> architecture for
+                    multiple applications using <b>Module Federation</b>.
+                  </li>
+                  <li>
+                    Developed a <b>social network</b> web application with
+                    posts, groups and events.
+                  </li>
+                  <li>
+                    Lead and mentor a team of <b>4 front-end developers</b>,
+                    providing technical guidance, code reviews, and
+                    architectural decisions while ensuring high-quality
+                    deliverables through best practices and standards.
+                  </li>
+                  <li>
+                    Designed, implemented, and maintained robust
+                    <b>CI/CD pipelines</b>
+                    to streamline, automate, and optimize the build, testing,
+                    and deployment processes for multiple applications.
+                  </li>
+                  <li>
+                    Created <b>design systems</b> & <b>npm packages</b> to
+                    standardize the UI/UX of applications, while using
+                    <b>Storybook</b> for documentation and development.
+                  </li>
+                  <li>
+                    Developed a web application that users can utilize to
+                    interact with <b>IOT devices in real-time</b>.
+                  </li>
+                  <li>
+                    Implemented a platform to manage CCTV cameras and watch the
+                    <b>streams in real-time</b>.
+                  </li>
+                  <li>
+                    Integrated <b>3D models</b> on a web application and created
+                    scenes using <b>Three.js</b>.
+                  </li>
+                  <li>
+                    Integrated <b>real-time communication systems</b> to display
+                    data instantly and keep web applications up-to-date.
+                  </li>
+                  <li>
+                    Worked with and integrated the <b>Stripe API</b> into a
+                    subscription payment system to allow transactions on a
+                    platform.
+                  </li>
+                  <li>
+                    Worked with relevant and trending technologies, such as
+                    <b>React-Query</b>, <b>Module Federation</b> and
+                    <b>TypeScript</b>.
+                  </li>
+                </ul>
+              </div>
+              <div class="curriculum-vitae__divider"></div>
+              <div class="curriculum-vitae__info-block">
+                <div>
+                  <b>Moloni Lda</b>, Vila Real, Portugal, Jan 2020 - May 2021
+                </div>
+                <b>Fullstack Web Developer</b>
+                <ul>
+                  <li>
+                    Developed a ticketing system for users to create and solve
+                    current issues.
+                  </li>
+                  <li>
+                    Worked on an invoicing software as a fullstack developer,
+                    utilizing technologies such as PHP, MySQL, HTML, CSS and
+                    JavaScript.
+                  </li>
+                  <li>
+                    Developed plugins to integrate e-commerce platforms with the
+                    invoicing software, such as WooCommerce, PrestaShop,
+                    Magento, etc.
+                  </li>
+                </ul>
+              </div>
+              <div class="curriculum-vitae__divider"></div>
+              <div class="curriculum-vitae__info-block">
+                <div>
+                  <b>4ALL Software</b>, Vila Real, Portugal, Sep 2019 - Jan 2020
+                </div>
+                <b>Front-End Web Developer</b>
+                <ul>
+                  <li>
+                    Developed a web application to request car sharing trips.
+                  </li>
+                  <li>
+                    Worked with technologies such as HTML, CSS, SASS,
+                    JavaScript, Bootstrap and JQuery.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="curriculum-vitae__section">
+            <h5 class="curriculum-vitae__main-title">Education</h5>
+            <div class="curriculum-vitae__info">
+              <div class="curriculum-vitae__info-block">
+                <div>May 2024</div>
+                <div>
+                  <b>Master's Degree in Computer Engineering</b> at the
+                  University of Trás-Os-Montes and Alto Douro, Vila Real,
+                  Portugal
+                </div>
+                <ul>
+                  <li>
+                    Master's thesis: "Web application development using
+                    micro-frontends architecture".
+                  </li>
+                </ul>
+              </div>
+              <div class="curriculum-vitae__divider"></div>
+              <div class="curriculum-vitae__info-block">
+                <div>July 2019</div>
+                <div>
+                  <b>Bachelor's Degree in Computer Engineering</b> at the
+                  University of Trás-Os-Montes and Alto Douro, Vila Real,
+                  Portugal
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="curriculum-vitae__section">
+            <h5 class="curriculum-vitae__main-title">Languages</h5>
+            <div class="curriculum-vitae__info">
+              <div class="curriculum-vitae__languages">
+                <div>
+                  <h6>English</h6>
+                  <div>Advanced</div>
+                </div>
+                <div>
+                  <h6>Portuguese</h6>
+                  <div>Native</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="curriculum-vitae__personal">
+        <img class="curriculum-vitae__foto" src="cvFoto.png" alt="Cv profile" />
+        <div class="curriculum-vitae__personal-section">
+          <h6 class="curriculum-vitae__personal-title">Contact</h6>
+          <ul class="curriculum-vitae__contact">
+            <li>
+              <img
+                src="phone.svg"
+                class="curriculum-vitae__icon"
+                alt="phone number"
+              />
+              <div>934693040</div>
+            </li>
+            <li>
+              <img
+                src="envelope.svg"
+                class="curriculum-vitae__icon"
+                alt="email"
+              />
+              <div>ricardo.r.alves30@gmail.com</div>
+            </li>
+            <li>
+              <img
+                src="linkedin.svg"
+                class="curriculum-vitae__icon"
+                alt="linkedin"
+              />
+              <div>
+                <a
+                  href="https://www.linkedin.com/in/ricardo-alves-48844a186"
+                  style="color: white; text-decoration: none"
+                  >linkedin.com/in/ricardo-alves-48844a186</a
+                >
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="curriculum-vitae__personal-section">
+          <h6 class="curriculum-vitae__personal-title">Technical Skills</h6>
+          <ul class="curriculum-vitae__skills">
+            <li>React</li>
+            <li>Redux</li>
+            <li>React-Query</li>
+            <li>TypeScript</li>
+            <li>Module Federation</li>
+            <li>Micro-frontends</li>
+            <li>CI/CD</li>
+            <li>Git</li>
+            <li>GitHub & Bitbucket</li>
+            <li>RsBuild</li>
+            <li>Storybook</li>
+            <li>Webpack</li>
+          </ul>
+        </div>
+        <div class="curriculum-vitae__personal-section">
+          <h6 class="curriculum-vitae__personal-title">Soft Skills</h6>
+          <ul class="curriculum-vitae__skills">
+            <li>Advanced English proficiency</li>
+            <li>Team leadership / Mentoring</li>
+            <li>Quick self-learner</li>
+            <li>Proactivity</li>
+            <li>Resilience in problem-solving</li>
+            <li>Good team member</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
